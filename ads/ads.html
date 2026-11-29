@@ -1,0 +1,92 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ddd;font-family:Inter,Arial,sans-serif}
+.ad{width:1080px;height:1080px;position:relative;overflow:hidden;margin-bottom:20px;padding:84px}
+.brand{position:absolute;left:84px;bottom:64px;font-weight:900;letter-spacing:3px;font-size:30px}
+.brand span{font-weight:500;letter-spacing:0;font-size:24px;margin-left:14px;opacity:.75}
+.cta{position:absolute;right:84px;bottom:52px;font-weight:800;font-size:30px;padding:22px 34px;border-radius:14px}
+.kicker{font-weight:800;font-size:30px;letter-spacing:2px;text-transform:uppercase}
+h1{font-weight:900;line-height:1.02;letter-spacing:-2px}
+p{font-weight:500;line-height:1.35}
+/* A1 */
+#a1{background:#0F2A44;color:#fff}
+#a1 .kicker{color:#F6A623;margin-bottom:40px}
+#a1 h1{font-size:108px;margin-bottom:46px}
+#a1 h1 em{font-style:normal;color:#F6A623}
+#a1 p{font-size:38px;max-width:860px;opacity:.9}
+#a1 .cta{background:#F6A623;color:#0F2A44}
+/* A2 */
+#a2{background:#F4EFE6;color:#1d1d1d}
+#a2 .diary{background:#fff;border-radius:22px;box-shadow:0 14px 40px rgba(0,0,0,.12);padding:40px 44px;margin:36px 0 0;width:820px}
+#a2 .diary .t{font-weight:800;font-size:30px;color:#0F2A44;margin-bottom:20px}
+#a2 .row{display:flex;justify-content:space-between;font-size:30px;padding:16px 0;border-top:2px solid #eee}
+#a2 .row b{color:#0F2A44}
+#a2 .row .tag{background:#E3F1DF;color:#2E6B2E;font-weight:800;font-size:22px;padding:6px 14px;border-radius:30px}
+#a2 h1{font-size:84px;color:#0F2A44}
+#a2 .cta{background:#0F2A44;color:#fff}
+#a2 .brand{color:#0F2A44}
+/* A3 */
+#a3{background:#fff;color:#111}
+#a3 .kicker{color:#C0392B;margin-bottom:30px}
+#a3 h1{font-size:96px;margin-bottom:44px}
+#a3 ul{list-style:none;font-size:40px;font-weight:700}
+#a3 li{padding:20px 0 20px 70px;position:relative;border-bottom:2px solid #f0f0f0}
+#a3 li:before{content:"✕";position:absolute;left:0;top:18px;color:#C0392B;font-weight:900}
+#a3 li.ok:before{content:"✓";color:#2E8B57}
+#a3 li.ok{color:#0F2A44}
+#a3 .cta{background:#111;color:#fff}
+/* A4 */
+#a4{background:#F6A623;color:#0F2A44}
+#a4 .kicker{margin-bottom:36px}
+#a4 h1{font-size:118px;margin-bottom:44px}
+#a4 p{font-size:40px;max-width:880px;font-weight:700}
+#a4 .pin{position:absolute;right:70px;top:70px;width:200px;height:200px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#0F2A44}
+#a4 .pin:after{content:"";position:absolute;width:76px;height:76px;border-radius:50%;background:#F6A623;left:62px;top:62px}
+#a4 .cta{background:#0F2A44;color:#fff}
+</style></head><body>
+
+<div class="ad" id="a1">
+  <div class="kicker">For UK kitchen showrooms</div>
+  <h1>Booked design visits.<br><em>Not</em> leads.</h1>
+  <p>We find homeowners planning a new kitchen, call every enquiry ourselves, and book the serious ones straight into your showroom diary.</p>
+  <div class="brand">DNVRLEADS</div>
+  <div class="cta">See how it works →</div>
+</div>
+
+<div class="ad" id="a2">
+  <h1>What if your diary<br>looked like this?</h1>
+  <div class="diary">
+    <div class="t">Showroom diary · this week</div>
+    <div class="row"><span><b>Tue 10:00</b> · Design visit</span><span class="tag">Booked by us</span></div>
+    <div class="row"><span><b>Wed 14:30</b> · Design visit</span><span class="tag">Booked by us</span></div>
+    <div class="row"><span><b>Thu 11:00</b> · Design visit</span><span class="tag">Booked by us</span></div>
+    <div class="row"><span><b>Sat 09:30</b> · Design visit</span><span class="tag">Booked by us</span></div>
+  </div>
+  <div class="brand">DNVRLEADS<span>Illustration only</span></div>
+  <div class="cta">Book a 15-min call</div>
+</div>
+
+<div class="ad" id="a3">
+  <div class="kicker">Kitchen company owners</div>
+  <h1>Tired of chasing<br>dead enquiries?</h1>
+  <ul>
+    <li>Form fills that never pick up</li>
+    <li>"Just getting prices" time-wasters</li>
+    <li>Leads shared with 3 other firms</li>
+    <li class="ok">Qualified homeowners, booked in for you</li>
+  </ul>
+  <div class="brand">DNVRLEADS</div>
+  <div class="cta">Talk to us →</div>
+</div>
+
+<div class="ad" id="a4">
+  <div class="pin"></div>
+  <div class="kicker">One kitchen company per area</div>
+  <h1>Is your<br>town taken?</h1>
+  <p>We only work with one showroom in each area, so we never send your homeowners to the competitor down the road.</p>
+  <div class="brand">DNVRLEADS</div>
+  <div class="cta">Check your area →</div>
+</div>
+</body></html>

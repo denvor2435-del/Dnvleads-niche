@@ -7,11 +7,11 @@ Rule from the course: **don't move past a checkpoint until every box is ticked.*
 ---
 
 ## 📍 Current position
-- **Stage:** Module 3: Niche locked. Now: financial proof + Module 2 setup
-- **Niche:** Kitchen design & installation companies (showrooms / supply + fit, NOT fit-only fitters), UK. Say "kitchen companies" on calls; search "kitchen showroom / kitchen design / fitted kitchens [town]"
-- **Region 1:** Surrey + Hertfordshire (London commuter belt), then expand region by region
+- **Stage:** Niche switched to US roofing (2026-12-02). Module 3 re-check + Module 4 dialling
+- **Niche:** Roofing contractors, United States (residential roof replacement). Was UK kitchens until 2026-12-01
+- **Region 1:** Dallas–Fort Worth, TX, then the Sun Belt/hail belt city by city (us-roofing/data/cities.txt)
 - **Capacity:** 30 hrs/week
-- **Next action:** Make the GitHub repos private (they're public), then dial Guildford using the *Call Script* tab in the Google Sheet. First 5–10 calls = research calls for 3.9
+- **Next action:** Dial the 2026-12-02 tab of the US Roofing Call List (3pm–11pm UK = 9am–5pm Texas). First 5–10 calls = research calls (avg roof job $, margin, lead source) for 3.9
 - **Blocked on:** nothing
 
 ---
@@ -81,6 +81,8 @@ Rule from the course: **don't move past a checkpoint until every box is ticked.*
 | 2026-11-24 | Daily lead list: Google Places, <150 reviews, priority towns in Surrey + Herts first; chains and off-niche trades filtered out | My own approach to fill the 4.27 prospect list. BBB is US/Canada only, so UK checks use Companies House (owner names) + TPS/CTPS | 4.27 |
 
 | 2026-11-25 | Call framework: course train track (4.12–4.20) adapted to kitchens, kept in the private Google Sheet's *Call Script* tab, not in GitHub | Course content is confidential and these repos are public. Kitchen wording + pitch are my drafts until the offer is locked (3.13) | 4.12–4.20 |
+
+| 2026-12-02 | **Switched niche: UK kitchens → US roofing.** Kitchen daily list paused; new US roofing pipeline (Google <150 reviews + BBB cross-check), DFW first | User's decision. Roofing is the course's own example niche (3.5 rough US value $17.5K, 4.13/4.14/4.20 scripts are roofing). Note: course says test before switching (3.7) and talk to Amber/Noah first (3.8) | 3.5–3.8 |
 
 ## 💷 Financial proof (3.9): research calls
 Placeholder (my guess, replace with real data): £15K job × 30% − £1K ads ≈ £3.5K ceiling → fee ~£2K–£3K/mo.

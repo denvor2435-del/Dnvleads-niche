@@ -7,11 +7,11 @@ Rule from the course: **don't move past a checkpoint until every box is ticked.*
 ---
 
 ## 📍 Current position
-- **Stage:** Module 3: Niche locked. Now: financial proof + Module 2 setup
-- **Niche:** Kitchen fitters (full kitchen design & installation), UK
+- **Stage:** Module 3: Niche switched to epoxy flooring (2026-12-03). Now: financial proof + Module 2 setup
+- **Niche:** Epoxy / resin flooring, UK. Specific service (garage, home or commercial) to pick after research calls
 - **Region 1:** Surrey + Hertfordshire (London commuter belt), then expand region by region
 - **Capacity:** 30 hrs/week
-- **Next action:** 5–10 research calls to Surrey/Herts kitchen companies (avg job £, margin, lead source) + finish Module 2 setup
+- **Next action:** 5–10 research calls to Surrey/Herts epoxy flooring companies (avg job £, margin, lead source, which floors they want more of) + finish Module 2 setup
 - **Blocked on:** nothing
 
 ---
@@ -32,7 +32,7 @@ Rule from the course: **don't move past a checkpoint until every box is ticked.*
 - [ ] Committed to doing modules in order
 
 ### Module 3a: Niche (3.9)
-- [x] Choose ONE niche (+ specific service + UK region): **Kitchen fitters, Surrey + Herts**
+- [x] Choose ONE niche (+ specific service + UK region): **Epoxy flooring, Surrey + Herts** (specific service: after research calls)
 - [ ] Prove it makes financial sense (real avg job value from owners → break-even formula)
 - [x] Choose testing period: **until 500 dials (≈2–3 weeks at 30 hrs/wk)**, then run the 3.7 check (≥5 owners per 200 dials)
 
@@ -76,13 +76,14 @@ Rule from the course: **don't move past a checkpoint until every box is ticked.*
 | Date | Decision | Why | Lesson |
 |---|---|---|---|
 | 2026-11-23 | Niche: **kitchen fitters** (full design & install). Backup: roofing | High ticket (on course high-AOV list); visual for Meta ads; 8.27 kitchen example call. Real estate dropped (not covered by course system); restaurants too low AOV | 3.2–3.5 |
+| 2026-12-03 | Niche switched: **epoxy flooring** (was kitchen fitters). Zero dials done, so no test data lost. No more switches until the 500-dial test is done | User's choice. Course: one niche, avoid shiny-object switching | 3.1–3.8 |
 | 2026-11-23 | Region 1: **Surrey + Hertfordshire** | My judgment: high house values → bigger kitchens; enough firms for 200+ prospects | 4.27 |
 | 2026-11-23 | Testing period: until 500 dials | Course leaves length open; tied to Module 4 checkpoint | 3.7, 3.9, 4.27 |
 
 ## 💷 Financial proof (3.9): research calls
-Placeholder (my guess, replace with real data): £15K job × 30% − £1K ads ≈ £3.5K ceiling → fee ~£2K–£3K/mo.
+No figures yet. Formula (3.9): avg job £ × margin − monthly ad spend ≈ fee. Fill from research calls. Epoxy isn't on the course's higher-AOV list (3.4), so this check decides if the niche works.
 
-| Company | Area | Avg kitchen job £ | Margin % | Where jobs come from |
+| Company | Area | Avg floor job £ | Margin % | Where jobs come from |
 |---|---|---|---|---|
 | | | | | |
 

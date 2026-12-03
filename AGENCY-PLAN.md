@@ -9,7 +9,7 @@ Rule from the course: **don't move past a checkpoint until every box is ticked.*
 ## 📍 Current position
 - **Stage:** Module 3: Niche switched to epoxy flooring (2026-12-03). Now: financial proof + Module 2 setup
 - **Niche:** Residential garage floor coating (epoxy, polyaspartic, polyurea, flake, metallic). Independents first. ICP: `US-GARAGE-COATING-ICP.md`
-- **Region:** Southern US. Texas first (DFW, Houston, Austin, San Antonio), then AZ, FL, GA, NC/SC, TN, NV, OK (decided 2026-12-03). ⚠️ Check Texas SB 140 telemarketer registration before dialing Texas. Dial from a US 214 number. Calling from the UK: US business hours are about 2pm–1am UK time, depending on the state
+- **Region:** Whole US, all states (decided 2026-12-03). ⚠️ Check state telemarketing rules (Texas SB 140, Florida, Oklahoma at minimum) before dialing those states. Dial from a US 214 number. Calling from the UK: US business hours are about 2pm–1am UK time, depending on the state
 - **Capacity:** 30 hrs/week
 - **Next action:** 5–10 research calls to US epoxy flooring companies (avg job $, margin, lead source, which floors they want more of) + finish Module 2 setup
 - **Blocked on:** nothing
@@ -32,7 +32,7 @@ Rule from the course: **don't move past a checkpoint until every box is ticked.*
 - [ ] Committed to doing modules in order
 
 ### Module 3a: Niche (3.9)
-- [x] Choose ONE niche (+ specific service + UK region): **Residential garage floor coating, southern US, Texas first**
+- [x] Choose ONE niche (+ specific service + UK region): **Residential garage floor coating, whole US**
 - [ ] Prove it makes financial sense (real avg job value from owners → break-even formula)
 - [x] Choose testing period: **until 500 dials (≈2–3 weeks at 30 hrs/wk)**, then run the 3.7 check (≥5 owners per 200 dials)
 
@@ -77,6 +77,7 @@ Rule from the course: **don't move past a checkpoint until every box is ticked.*
 |---|---|---|---|
 | 2026-11-23 | Niche: **kitchen fitters** (full design & install). Backup: roofing | High ticket (on course high-AOV list); visual for Meta ads; 8.27 kitchen example call. Real estate dropped (not covered by course system); restaurants too low AOV | 3.2–3.5 |
 | 2026-12-03 | Niche switched: **epoxy flooring** (was kitchen fitters). Zero dials done, so no test data lost. No more switches until the 500-dial test is done | User's choice. Course: one niche, avoid shiny-object switching | 3.1–3.8 |
+| 2026-12-03 | Region: **all US states** (was Texas first) | User's choice. Course says one region; narrow if <5 owners per 200 dials | 3.7 |
 | 2026-12-03 | Narrowed: **residential garage floor coating, southern US, Texas first**. Draft offer + price: $1–1.5K/mo + ad spend or $75–100 per booked estimate (research says raise to $125–150). Note: course says first 2 clients performance-based (6% of revenue, ≥$1K ad spend, 60 days) | User's choice; ICP research | 3.14, 3.17 |
 | 2026-12-03 | Market: **US, whole country** (was Surrey + Herts) | User's choice. Course is U.S.-based, so its $ figures, scripts and A2P steps apply as written | 3.5, 3.9, Module 8 |
 | 2026-11-23 | Region 1: **Surrey + Hertfordshire** | My judgment: high house values → bigger kitchens; enough firms for 200+ prospects | 4.27 |

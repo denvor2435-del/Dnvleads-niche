@@ -1,4 +1,6 @@
-# ICP: Residential Garage Floor Coating Companies (Southern US, Texas first)
+# ICP: Residential Garage Floor Coating Companies (whole US)
+
+> **Scope (updated 2026-12-03):** calling **all US states**. Texas research below is the worked example; the same signals and rubric apply everywhere.
 
 Research date: 2026-12-03. Built for DnvrLeads (Meta ads + AI voice agent, cold-called from a 214 number).
 
@@ -20,7 +22,8 @@ Research date: 2026-12-03. Built for DnvrLeads (Meta ads + AI voice agent, cold-
 | **$1–1.5K/month retainer** | ✅ Fair | ESTIMATE: $3,500 job × ~45% gross margin ≈ $1,575 profit. One closed job covers your fee, which is the course break-even rule [Course 3.9 / Module 3 pricing] | Keep. Lead with "one job pays for me" |
 | **Guarantee: 10 qualified estimates in 30 days** | ⚠️ Risky as worded | Setup, ad learning and SMS registration eat the first 1–3 weeks | Say "**30 days from the day ads go live**", define "qualified" in writing (homeowner, 2+ car garage, timeline ≤ 90 days, OK with price range), and require ≥ $1K/mo ad spend (the course also requires ≥ $1K ad spend for performance deals [Course 3.14]) |
 | **AI voice agent calling leads** | ⚠️ Legal setup needed | FCC ruled (Feb 2024) AI voices count as "artificial" voices under the TCPA; marketing calls with them need **prior express written consent** ([Orrick](https://www.orrick.com/insights/2024/02/Did-the-FCC-Really-Ban-AI-Generated-Voice-Calls-No-But-Restrictions-Apply), [ABA Banking Journal](https://bankingjournal.aba.com/2024/02/fcc-rules-that-consent-required-for-ai-generated-voices-in-outbound-calls/)) | Every lead form needs a consent checkbox naming the client company and saying they may be called/texted, including by automated/AI calls. Get this checked by a US lawyer. *Not legal advice.* |
-| **Cold calling Texas from a 214 number** | 🔴 Check before you dial | Texas SB 140 (in force **1 Sept 2025**) can require telemarketer **registration** with the Texas Secretary of State; violations are actionable under the DTPA, with reports of **$5,000 per call/text** exposure ([Orrick](https://www.orrick.com/en/insights/2025/08/navigating-changes-to-texas-telemarketing-law), [JW](https://www.jw.com/news/insights-texas-tcpa-sb-140/), [Lowenstein](https://www.lowenstein.com/news-insights/publications/client-alerts/texas-mini-tcpa-goes-into-effect-september-1-2025-what-you-need-to-know-privacy)). I **could not confirm** whether a business-to-business exemption covers you | Read Tex. Bus. & Com. Code ch. 302 exemptions yourself or ask a US lawyer **before** Texas dialing. Safe interim: start dialing **AZ / FL / GA / NC** while you check |
+| **Cold calling the whole US from a 214 number** | 🔴 Check state rules before you dial | Some states have their own telemarketing laws on top of federal rules. My notes, to verify: **Florida** (FTSA) and **Oklahoma** (OTSA) are known "mini-TCPA" states, and Texas is below. Calling only business lines may be exempt in some states. I haven't confirmed this. |
+| **Texas specifically** | 🔴 Check before you dial | Texas SB 140 (in force **1 Sept 2025**) can require telemarketer **registration** with the Texas Secretary of State; violations are actionable under the DTPA, with reports of **$5,000 per call/text** exposure ([Orrick](https://www.orrick.com/en/insights/2025/08/navigating-changes-to-texas-telemarketing-law), [JW](https://www.jw.com/news/insights-texas-tcpa-sb-140/), [Lowenstein](https://www.lowenstein.com/news-insights/publications/client-alerts/texas-mini-tcpa-goes-into-effect-september-1-2025-what-you-need-to-know-privacy)). I **could not confirm** whether a business-to-business exemption covers you | Read Tex. Bus. & Com. Code ch. 302 exemptions yourself or ask a US lawyer **before** Texas dialing. Safe interim: start dialing **AZ / FL / GA / NC** while you check |
 | **Franchises** | ⚠️ Deprioritise | High revenue but they pay brand funds and may have franchisor marketing programmes (section 1b) | Target **independents**. Call franchisees only after you've read their FDD's Item 11 |
 | **Name** | Minor | You've used both "DNV Leads" and "DnvrLeads" | Pick one before you register the domain, GHL and Instagram handle |
 
@@ -59,7 +62,8 @@ Research date: 2026-12-03. Built for DnvrLeads (Meta ads + AI voice agent, cold-
 ### 1d. Online footprint of a good fit
 ESTIMATE (I couldn't read Google Maps): **30–150 Google reviews, 4.6+ stars, reviews in the last 60 days, owner replies, real before/after photos, a basic website, an Instagram/Facebook that posts jobs but no active Meta ads**. Verify on each lead (section 6).
 
-### 1e. Top 15 cities/suburbs
+### 1e. Top 15 cities/suburbs (Texas example)
+> **My notes:** For other states, use the same test: fast-growing, high-income suburbs with new-build homes and 2–3-car garages. I haven't researched cities outside Texas.
 Sources for income and growth: [GoBankingRates/Yahoo 2025](https://finance.yahoo.com/news/30-fastest-growing-wealthy-suburbs-120015108.html) (ACS 2018–2023 data, so a bit old), [Texas Tribune 2026](https://www.texastribune.org/2026/05/14/texas-dallas-el-paso-arlington-plano-celina-city-population-census/), [KXAN/Yahoo](https://www.yahoo.com/news/were-texas-fastest-growing-cities-120000450.html). Ranking logic is **ESTIMATE**: new-build suburbs with high income = big attached 2–3-car garages + owners who spend on homes.
 
 | # | City (metro) | Evidence | Why |
@@ -91,7 +95,7 @@ Sources for income and growth: [GoBankingRates/Yahoo 2025](https://finance.yahoo
 | Background | Ex-painters, concrete guys, franchise buyers and career-changers. Suppliers sell **equipment packages to "small business owners and beginners"** and run **3- and 5-day certification courses** (XPS) | [XPS training](https://xtremepolishingsystems.com/blogs/decorative-concrete-and-epoxy-blog/get-certified-with-hands-on-training-installing-polished-concrete-and-epoxy-floor-systems), [XPS FAQ](https://xtremepolishingsystems.com/pages/faq). Penntek/Simiron dealer programmes: **not found** |
 | Age | **Not found.** ESTIMATE: 28–50 | |
 | Their day | Texas summer slabs reportedly hit **110–130°F**, and pot life drops sharply in heat, so installs start early ([Concrete Decor](https://concretedecor.net/?p=56819), [One Stop Epoxy](https://onestopepoxy.com/pages/what-temperature-is-best-for-installing-epoxy-flooring)) | ESTIMATE: on site 6am–2pm, estimates late afternoon |
-| When to call (UK time, Central Time owners) | ESTIMATE: **7–8:30am CT (1–2:30pm UK)** before they're mid-coat, or **4–6pm CT (10pm–midnight UK)** after the job. Avoid 9am–2pm CT (product is curing; they won't answer) | Reasoning from install schedule |
+| When to call | ESTIMATE, owner's local time: **7–8:30am** before they're mid-coat, or **4–6pm** after. In UK time: Eastern 12–1:30pm / 9–11pm · Central 1–2:30pm / 10pm–12am · Mountain 2–3:30pm / 11pm–1am · Pacific 3–4:30pm / 12–2am. Easiest for you: **Eastern + Central mornings (12–2:30pm UK)**. Original note (Central):fter the job. Avoid 9am–2pm CT (product is curing; they won't answer) | Reasoning from install schedule |
 | Cares about | Full schedule, leads that aren't price shoppers, not wasting money on Angi | Section 3 quotes |
 | Decision | Owner decides. ESTIMATE: spouse often does books/office; ask "Is there anyone else who'd want to see this?" | **Not found** |
 
@@ -183,7 +187,7 @@ Use the course's objection method (the 5 types of objections and the 3 R's) [Cou
 | 6 | "I don't trust AI calling my customers." | "Fair. It just books. You can listen to every call recording, and you can turn it off." |
 | 7 | "I'm too busy right now." | "Good problem. Spring fills up fast. Let's set it up now so it's ready when you need it." |
 | 8 | "I'm a franchise, I can't." | "Do you know if you're allowed to run local ads? If yes, I'd love 15 minutes. If not, no worries." |
-| 9 | "You're in the UK?" | "I am. I work Texas hours, and you'll talk to me directly, not an account manager." |
+| 9 | "You're in the UK?" | "I am. I work your hours, and you'll talk to me directly, not an account manager." |
 | 10 | "Send me an email." | Use the course's "send me an email" reply: offer a short demo time instead [Course 4.20]. |
 
 ---
@@ -197,7 +201,7 @@ Use the course's objection method (the 5 types of objections and the 3 R's) [Cou
 - "Now hiring" / "join our crew" on site or Facebook
 - Residential garages on the homepage
 - **No ads** in Meta Ad Library, or ads with weak creative/no offer
-- Based in a top-15 city (section 1e)
+- Based in a fast-growing, high-income suburb with new-build homes (section 1e shows the Texas examples)
 - On Angi/HomeAdvisor/Thumbtack (paying for leads = has a marketing budget + likely pain)
 
 **Bad fit ❌**
@@ -223,7 +227,7 @@ Add these columns to the Google Sheet. Each takes under 2 minutes.
 | 5 | Meta ads status | Meta Ad Library | 15 = no ads · 10 = weak ads · 0 = strong ads running 60+ days |
 | 6 | Independent (not franchise) | Name/website | 10 = independent · 0 = franchise |
 | 7 | Growth signal | Site/Facebook "hiring", new crew, new van | 10 = yes · 0 = no |
-| 8 | Target city | Address | 10 = top-15 list · 5 = elsewhere in metro · 0 = rural |
+| 8 | Target city | Address | 10 = fast-growing affluent suburb (e.g. section 1e list) · 5 = elsewhere in a metro · 0 = rural |
 
 **A (70–100): call first. B (50–69): call after A. C (<50): skip.**
 
@@ -248,14 +252,14 @@ Add these columns to the Google Sheet. Each takes under 2 minutes.
 ## 9. Final ICP summary
 
 **Read before every calling session:**
-> I'm calling owner-operated, independent garage floor coating companies in fast-growing, high-income Texas suburbs (Prosper, Celina, Frisco, Fulshear, Katy, Leander). They do $250K–$1M a year with 1–3 crews, sell polyaspartic/flake floors at roughly $3–5K a job, and keep about half of that as gross profit. The owner is on the tools early, so I call at 7–8:30am or 4–6pm Central. They've likely been burned by shared Angi/HomeAdvisor leads that are unreachable or price-shopping. I lead with that pain, offer exclusive leads that my AI calls in 60 seconds, and make it risk-free: 10 qualified estimates in 30 days or no fee. One job pays for me.
+> I'm calling owner-operated, independent garage floor coating companies in fast-growing, high-income US suburbs (Texas examples: Prosper, Celina, Frisco, Fulshear, Katy, Leander). They do $250K–$1M a year with 1–3 crews, sell polyaspartic/flake floors at roughly $3–5K a job, and keep about half of that as gross profit. The owner is on the tools early, so I call at 7–8:30am or 4–6pm Central. They've likely been burned by shared Angi/HomeAdvisor leads that are unreachable or price-shopping. I lead with that pain, offer exclusive leads that my AI calls in 60 seconds, and make it risk-free: 10 qualified estimates in 30 days or no fee. One job pays for me.
 
-**One line:** *Independent residential garage-coating owners in high-growth southern suburbs, 30–150 reviews, 1–3 crews, tired of shared leads.*
+**One line:** *Independent residential garage-coating owners in high-growth US suburbs, 30–150 reviews, 1–3 crews, tired of shared leads.*
 
 ---
 
 ## Top 5 actions this week
-1. **Check Texas SB 140 before dialing Texas.** Read the ch. 302 exemptions or ask a US lawyer. Until then, build your list in AZ/FL/GA/NC.
+1. **Check state calling rules first** (Texas SB 140, Florida, Oklahoma at minimum). Ask a US lawyer or read each state's B2B exemptions. Until then, leave TX/FL/OK off the list and dial the other states.
 2. **Fix the price and guarantee wording:** per-estimate price to **$125–150**; guarantee starts **from ad launch**, with "qualified" defined in writing.
 3. **Build the 200-prospect list** [Course 4.27] and score each with the section 7 rubric. Start with A leads.
 4. **Spend 15 minutes in the Meta Ad Library** and note 10 competitor offers in your cities.

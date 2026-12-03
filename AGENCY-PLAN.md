@@ -7,11 +7,11 @@ Rule from the course: **don't move past a checkpoint until every box is ticked.*
 ---
 
 ## 📍 Current position
-- **Stage:** Niche switched to US roofing (2026-12-02). Module 3 re-check + Module 4 dialling
-- **Niche:** Roofing contractors, United States (residential roof replacement). Was UK kitchens until 2026-12-01
-- **Region 1:** Dallas–Fort Worth, TX, then the Sun Belt/hail belt city by city (us-roofing/data/cities.txt)
+- **Stage:** Niche switched to US garage floor coatings (2026-12-03). Module 3 re-check + Module 4 dialling
+- **Niche:** Residential garage floor coating companies, US (epoxy / polyaspartic / polyurea / flake). Offer: Meta ads + AI voice qualification. Was US roofing 2026-12-02, UK kitchens before that
+- **Region 1:** Texas metros, then AZ, FL, GA, NC, TN, NV, SC, OK in the user's city order (us-garage-coatings/data/cities.txt)
 - **Capacity:** 30 hrs/week
-- **Next action:** Dial the 2026-12-02 tab of the US Roofing Call List (3pm–11pm UK = 9am–5pm Texas). First 5–10 calls = research calls (avg roof job $, margin, lead source) for 3.9
+- **Next action:** Dial the Garage Coatings Leads sheet (140 leads from 2026-12-02). First 5–10 calls = research calls (avg garage floor job $, margin, lead source) for 3.9
 - **Blocked on:** nothing
 
 ---
@@ -83,6 +83,8 @@ Rule from the course: **don't move past a checkpoint until every box is ticked.*
 | 2026-11-25 | Call framework: course train track (4.12–4.20) adapted to kitchens, kept in the private Google Sheet's *Call Script* tab, not in GitHub | Course content is confidential and these repos are public. Kitchen wording + pitch are my drafts until the offer is locked (3.13) | 4.12–4.20 |
 
 | 2026-12-02 | **Switched niche: UK kitchens → US roofing.** Kitchen daily list paused; new US roofing pipeline (Google <150 reviews + BBB cross-check), DFW first | User's decision. Roofing is the course's own example niche (3.5 rough US value $17.5K, 4.13/4.14/4.20 scripts are roofing). Note: course says test before switching (3.7) and talk to Amber/Noah first (3.8) | 3.5–3.8 |
+
+| 2026-12-03 | **Switched niche: US roofing → US garage floor coatings.** Roofing and kitchen daily runs stopped; daily lead run now garage coatings only (15+ reviews, verified data only) | User's decision. Not on the course's niche lists (3.4, 3.5); job values must come from owners | 3.4–3.8 |
 
 ## 💷 Financial proof (3.9): research calls
 Placeholder (my guess, replace with real data): £15K job × 30% − £1K ads ≈ £3.5K ceiling → fee ~£2K–£3K/mo.

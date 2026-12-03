@@ -10,7 +10,7 @@ Rule from the course: **don't move past a checkpoint until every box is ticked.*
 - **Stage:** Module 3: Niche switched to epoxy flooring (2026-12-03). Now: financial proof + Module 2 setup
 - **Niche:** Residential garage floor coating (epoxy, polyaspartic, polyurea, flake, metallic). Independents first. ICP: `US-GARAGE-COATING-ICP.md`
 - **Region:** Whole US, all states (decided 2026-12-03). ⚠️ Check state telemarketing rules (Texas SB 140, Florida, Oklahoma at minimum) before dialing those states. Dial from a US 214 number. Calling from the UK: US business hours are about 2pm–1am UK time, depending on the state
-- **Capacity:** 30 hrs/week
+- **Capacity:** work shifts Mon, Wed, Thu, Fri 4pm–12am (incl. travel). Cold calling: Mon/Wed/Thu/Fri 2–3:50pm UK, Tue 2–4pm + 9–11pm UK (≈11 hrs, ≈550 dials/week at 50/hr, 4.9). Content batching Sat 8:30–11:30am, Sun 1–5:45pm
 - **Next action:** 5–10 research calls to US epoxy flooring companies (avg job $, margin, lead source, which floors they want more of) + finish Module 2 setup
 - **Blocked on:** nothing
 

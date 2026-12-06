@@ -1,75 +1,85 @@
 # DnvrLeads: Locked-In Niche
 
-**Locked in:** 3 December 2026
-**Review date:** after 300 dials, not before.
+**Locked in:** 6 December 2026
+**Goal:** first £0–1k a month client, talking to as many owners as possible
+**Review date:** after 300 dials and 30 owner conversations, not before.
 
 ## The niche
-**Residential garage floor coating companies (epoxy, polyaspartic, flake) in the southern US.**
+**UK car protection and styling studios: ceramic coating, paint protection film (PPF),
+window tinting and vehicle wraps.**
 
-> DnvrLeads runs Facebook and Instagram ads that book qualified garage floor estimates
-> straight into your calendar. Every lead gets called by our AI within 60 seconds, so
-> you only show up to homeowners who are ready to buy.
+> DnvrLeads runs Facebook and Instagram ads that book ceramic coating, PPF and tint
+> appointments into your diary. Every enquiry gets a call from our AI within 60 seconds,
+> so you only see people with the car and budget for the job, not price shoppers.
 
 ## Why this niche
-- **Average job:** about $2.3k (typical $1.7–3.3k; premium polyaspartic up to about $6.9k)
-- Indoor work, so it runs year-round in warm states
-- Owner-run businesses where the owner answers the phone
-- Very visual before/after photos, which suit Meta ads
-- Upsell: garage cabinets and storage ("full garage makeover")
+- Owner-run studios, so the owner answers the phone (most owner conversations per dial)
+- Typical jobs: ceramic coating about £400–1,200+, PPF front + ceramic about £2–3.5k,
+  full PPF about £3–6k
+- Very visual Meta ads (gloss, water beading, before/after)
+- Indoor work, year-round
+- On the mentor's "best for beginners" list (car detailing + tint shops)
+- Combining ceramic, PPF, tint and wraps widens the market well beyond detailing alone
 
-## Ideal client
+## Who to call
 | Criteria | Target |
 |---|---|
-| Business | Installs residential garage or concrete floor coatings (independent or franchise owner) |
-| Size | 1–4 crews, about $300k–2m a year |
-| Reviews | 15–200+ Google reviews, 4.5★+ |
-| Signs they're ready | Before/after photos online, owner's number listed |
-| Skip | Paint and supply stores, flooring showrooms, commercial-only firms, <15 reviews |
+| Business | Studio with premises (unit/workshop) selling ceramic, PPF, tint or wraps |
+| Size | Owner + 1–5 staff |
+| Reviews | 15+ Google reviews, 4.5★+ |
+| Signs they're ready | Premium or new cars on Instagram, before/after content, price list or packages |
+| Skip | Hand car washes, chains, one-person mobile valeters, £50 valet-only businesses |
 
 ## Where
-1. **Texas first** (matches your 214 number): Dallas, Fort Worth, Plano, Frisco, McKinney, Arlington, Houston, Katy, Sugar Land, The Woodlands, Austin, Round Rock, San Antonio
-2. **Then:** Phoenix/Scottsdale/Mesa, Tampa, Orlando, Jacksonville, Miami, Fort Myers, Atlanta, Charlotte, Raleigh, Nashville, Las Vegas, Charleston, Greenville, Oklahoma City, Tulsa
-3. **From March or April:** add northern cities as the weather warms up
+1. **South Wales:** Cardiff, Newport, Swansea, Bridgend, Caerphilly, Barry
+2. **South West:** Bristol, Bath, Gloucester, Cheltenham, Swindon, Exeter
+3. **Then:** smaller towns and the rest of the UK (less agency competition)
 
 ## Google Maps search terms
-`garage floor coating [city]` · `epoxy garage floor [city]` · `epoxy flooring [city]` ·
-`concrete coatings [city]` · `polyaspartic floor coating [city]` · `garage makeover [city]`
+`ceramic coating [town]` · `paint protection film [town]` · `PPF [town]` ·
+`detailing studio [town]` · `window tinting [town]` · `vehicle wraps [town]` ·
+`paint correction [town]`
 
 ## The offer
-- **Service:** Meta ads + AI voice qualification (within 60 seconds) + booking into their calendar
-- **Guarantee:** "If I don't book you at least 10 qualified estimates in 30 days, you don't pay my fee."
-- **Price:** $1–1.5k a month plus ad spend (about $1–1.5k, paid on their card), or $75–100 per booked estimate
-- **Later upsells:** garage storage ads, patios and pool decks, AI receptionist for missed calls
+- **Service:** Meta ads + AI calls each enquiry within 60 seconds + appointments booked into their diary
+- **Guarantee:** "If I don't book you at least X qualified appointments in 30 days, you don't pay my fee."
+- **Price:** £500–1,000 a month plus ad spend (on their card), or about £40–60 per booked appointment
+- **Target:** 2–3 studios = £1.5–2k a month total
+- **Seasonal hooks:** gift vouchers at Christmas, "protect your car from winter salt",
+  "new plate" offers in March and September
 
-## What the AI asks every lead
-1. Do you own the home?
-2. 1-, 2- or 3-car garage? Floor condition?
-3. Style (flake, metallic, solid)?
-4. Timeline (within 30 days or 1–3 months)?
-5. Budget check: "Most 2-car garages run $2–4k. Does that fit?"
-6. Book into the owner's calendar and send text reminders
+## What the AI asks every enquiry
+1. Car make, model and year? New or used?
+2. Which service (ceramic, PPF, tint, wrap)?
+3. Budget check: "Our ceramic packages start from about £X. Does that fit?"
+4. When do you want it done?
+5. Book the appointment into the owner's diary and send text reminders
 
 ## Daily targets
 | Metric | Target |
 |---|---|
-| New leads added to sheet | 100–200 |
-| Dials | 60–80 (7–9am and 4–6pm their time, which is about 1–3pm and 10pm–12am UK time for Texas) |
-| Conversations with owners | 15–25 |
+| New leads added to the sheet | 100+ |
+| Dials | 60–80 (9:30–11:30am and 2–4pm, avoiding busy drop-off and collection times) |
+| Owner conversations | 15–25 |
 | Meetings booked | 1–3 |
 
 ## 30-day plan
-- **Week 1:** set up the US 214 number (JustCall), register it on FreeCallerRegistry, build the first 300 leads, make 300 dials, refine the opener
+- **Week 1:** build 300 leads, make 300 dials, refine the opener
 - **Week 2:** 300+ dials, book 5–10 meetings, run demos
-- **Week 3:** close your first client with the risk-free guarantee, launch their ads and AI agent
-- **Week 4:** deliver estimates, collect proof, keep calling for client #2
+- **Week 3:** close your first studio with the guarantee, then launch their ads and AI agent
+- **Week 4:** deliver appointments, collect proof, close studios #2 and #3
 
 ## Rules
-1. **No niche switching before 300 dials.** Let your numbers decide, not opinions.
-2. One offer, said the same way on every call.
-3. Dial cold calls yourself. No autodialers or AI for cold calls.
-4. The AI only calls leads who opted in, with clear written consent for automated or AI calls on the Meta form. Have a lawyer check the wording.
+1. **No niche switching before 300 dials and 30 owner conversations.**
+2. One offer, said the same way on every call. Sell booked jobs; the AI is how you deliver them.
+3. Before calling, screen numbers against the TPS (sole traders and partnerships) and the CTPS (limited companies).
+4. The AI only calls people who enquired through the Meta form and ticked consent for
+   automated or AI calls. Have a solicitor check the wording.
 5. Ad spend always goes on the client's card.
 6. Remove anyone who asks not to be called.
 
-## Backup niche (only if epoxy fails after 300 dials)
-**Water softener and filtration dealers:** about $1–3.5k jobs, year-round, owner-run.
+## Next phase (after 2–3 case studies)
+Move up to **loft conversion and extension builders** at £1.5–2.5k per client.
+
+## Backup (only if studios fail after 300 dials)
+**Water softener and filtration dealers.**

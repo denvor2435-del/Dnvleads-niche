@@ -50,12 +50,44 @@ G Google Rating | H # Google Reviews | I Checkatrade Rating/Reviews |
 J Services (Walk-in shower/Wet room/Accessible/Full bathrooms) | K Ltd company? (Y/N/?) |
 L Runs Meta ads? (Y/N/?) | M ICP Score (A/B/C) | N Source URL |
 O TPS/CTPS Checked (leave blank) | P Call Outcome (leave blank) |
-Q Follow-up Date (leave blank) | R Notes
+Q Follow-up Date (leave blank) | R Notes | S Owner Name Confidence (High/Medium/Low/None)
 
-## Finding the owner name
-Check, in this order: About page, Google or Checkatrade review replies ("Thanks - Gareth"),
-names in reviews, Facebook page, Companies House (director names for limited companies).
-Write where you found it in Notes, e.g. "Owner from Companies House".
+## Finding the owner name (do this for EVERY lead)
+The owner is the person I'll ask for on the phone, so try hard to find a first name.
+Work through these sources in order and stop when you get a High-confidence match:
+
+1. **Website:** About / Meet the Team / Contact pages, footer, "Hi, I'm Dan, owner of…"
+2. **Google review replies:** owners often sign replies, e.g. "Thanks so much! - Gareth"
+   or "Cheers, Mike (Owner)". Check the 20 most recent replies.
+3. **Google reviews themselves:** customers often name the owner, e.g. "Steve and his
+   team were brilliant", "Dave came out to quote". Read at least the 20–30 most recent
+   reviews and note any name that appears repeatedly.
+4. **Checkatrade, MyBuilder, TrustATrader, Which? Trusted Traders:** profile "About us",
+   owner name on the profile, names in reviews and replies.
+5. **Facebook page:** About section, posts signed by the owner, names in recommendations.
+6. **Companies House** (limited companies): director names. If there's one director,
+   that's very likely the owner.
+7. **Business name clues:** e.g. "J Davies Bathrooms" → check reviews or Companies House
+   for a Davies whose first name starts with J.
+
+**How to decide the name from reviews:**
+- A name mentioned in **3+ different reviews** as quoting, running the job or being "the
+  boss" → likely the owner.
+- If several names appear (e.g. fitters), pick the person described as quoting, pricing,
+  designing or "owner/boss". Put the other names in Notes as "Also mentioned: …".
+- Never take a name from a single vague review on its own. Mark it Low.
+
+**Fill these for every lead:**
+- **Column C Owner Name:** first name at minimum, surname if found (e.g. "Gareth Jones").
+- **Column S Owner Name Confidence:**
+  - **High:** stated as owner/director on the website, profile or Companies House, or
+    signed owner replies
+  - **Medium:** named in 3+ reviews as quoting or running jobs, or a sole director
+    matching review names
+  - **Low:** one or two mentions only, or a best guess from the business name
+- **Notes:** where you found it, e.g. "Owner: Google review replies signed 'Gareth'" or
+  "Named in 5 reviews as quoting; Companies House director Gareth Jones".
+- If you can't find any name, write "?" in C and "None" in S. Never invent one.
 
 ## Checking for Meta ads
 Search the business name in the Meta Ad Library (UK). Y = running ads now, N = none found.
@@ -77,7 +109,7 @@ Mark the town Complete in the "Towns Done" tab with the date and number of leads
 
 ## End-of-day summary (reply in chat)
 - Total new leads added, and the A/B/C split
-- How many have an owner name
+- How many have an owner name, split by High / Medium / Low confidence
 - Towns completed, and where to start tomorrow
 - Any problems (duplicates, towns with few fitters)
 

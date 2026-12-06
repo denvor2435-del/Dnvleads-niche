@@ -1,85 +1,94 @@
-# DnvrLeads: Locked-In Niche
+# DnvrLeads: Locked-In Niche (final)
 
 **Locked in:** 6 December 2026
-**Goal:** first £0–1k a month client, talking to as many owners as possible
+**Goal:** first client at £1–1.5k a month, talking to as many owners as possible
 **Review date:** after 300 dials and 30 owner conversations, not before.
 
 ## The niche
-**UK car protection and styling studios: ceramic coating, paint protection film (PPF),
-window tinting and vehicle wraps.**
+**Independent UK bathroom fitters who specialise in walk-in showers, bath-to-shower
+conversions, wet rooms and accessible bathrooms.**
 
-> DnvrLeads runs Facebook and Instagram ads that book ceramic coating, PPF and tint
-> appointments into your diary. Every enquiry gets a call from our AI within 60 seconds,
-> so you only see people with the car and budget for the job, not price shoppers.
+> DnvrLeads runs Facebook ads that book home surveys for walk-in shower and accessible
+> bathroom conversions. Every enquiry gets a call from our AI within 60 seconds to check
+> they own their home and are ready, so you only visit serious customers.
 
-## Why this niche
-- Owner-run studios, so the owner answers the phone (most owner conversations per dial)
-- Typical jobs: ceramic coating about £400–1,200+, PPF front + ceramic about £2–3.5k,
-  full PPF about £3–6k
-- Very visual Meta ads (gloss, water beading, before/after)
-- Indoor work, year-round
-- On the mentor's "best for beginners" list (car detailing + tint shops)
-- Combining ceramic, PPF, tint and wraps widens the market well beyond detailing alone
+## Why this niche (from the "How to Find Winning Niches" framework)
+- **Why consumers buy:** safety, independence, avoiding falls. A needs-based purchase,
+  often pushed by adult children. Not weather- or trend-dependent.
+- **Why the business pays:** jobs of about £3–8k (bath to shower) and £7–15k (wet room or
+  full accessible bathroom), so one job covers months of your fee.
+- **Why now:** an ageing population; kitchen and bathroom projects lead UK renovation;
+  "improve, not move" (MyBuilder 2026).
+- **Underserved sub-niche:** national brands advertise heavily, which proves the demand,
+  while local independents mostly rely on word of mouth and Checkatrade.
+- **Owner access:** owner-run firms, no gatekeepers. Indoor work, year-round.
 
 ## Who to call
 | Criteria | Target |
 |---|---|
-| Business | Studio with premises (unit/workshop) selling ceramic, PPF, tint or wraps |
-| Size | Owner + 1–5 staff |
-| Reviews | 15+ Google reviews, 4.5★+ |
-| Signs they're ready | Premium or new cars on Instagram, before/after content, price list or packages |
-| Skip | Hand car washes, chains, one-person mobile valeters, £50 valet-only businesses |
+| Business | Independent bathroom fitter offering walk-in showers, wet rooms, accessible or mobility bathrooms |
+| Size | Owner + 1–10 staff or fitters |
+| Reviews | 15+ Google or Checkatrade reviews, 4.5★+ |
+| Signs they're ready | Before/after photos, "walk-in shower" or "wet room" pages, Checkatrade/Which? Trusted Trader profile |
+| Skip | National brands and franchises, bathroom showrooms with sales teams, plumbers who don't do full fits, <15 reviews |
 
 ## Where
-1. **South Wales:** Cardiff, Newport, Swansea, Bridgend, Caerphilly, Barry
-2. **South West:** Bristol, Bath, Gloucester, Cheltenham, Swindon, Exeter
-3. **Then:** smaller towns and the rest of the UK (less agency competition)
+1. **South Wales:** Cardiff, Newport, Swansea, Bridgend, Vale of Glamorgan, Caerphilly, Carmarthen
+2. **South West:** Bristol, Bath, Weston-super-Mare, Gloucester, Cheltenham, Exeter,
+   Torbay, Taunton
+3. **Then:** coastal and retirement-heavy areas (Devon, Cornwall, Dorset, North Wales,
+   East Sussex, Lincolnshire, Norfolk), then the rest of the UK
 
 ## Google Maps search terms
-`ceramic coating [town]` · `paint protection film [town]` · `PPF [town]` ·
-`detailing studio [town]` · `window tinting [town]` · `vehicle wraps [town]` ·
-`paint correction [town]`
+`walk in shower installation [town]` · `bath to shower conversion [town]` ·
+`wet room installer [town]` · `accessible bathroom [town]` · `mobility bathroom [town]` ·
+`disabled bathroom adaptations [town]` · `bathroom fitter [town]`
 
 ## The offer
-- **Service:** Meta ads + AI calls each enquiry within 60 seconds + appointments booked into their diary
-- **Guarantee:** "If I don't book you at least X qualified appointments in 30 days, you don't pay my fee."
-- **Price:** £500–1,000 a month plus ad spend (on their card), or about £40–60 per booked appointment
-- **Target:** 2–3 studios = £1.5–2k a month total
-- **Seasonal hooks:** gift vouchers at Christmas, "protect your car from winter salt",
-  "new plate" offers in March and September
+- **Service:** Meta ads + AI calls each enquiry within 60 seconds + home surveys booked into their diary
+- **Guarantee:** "If I don't book you at least 8 qualified home surveys in 30 days, you don't pay my fee."
+- **Price:** £1–1.5k a month plus ad spend (on their card), or about £75–120 per booked survey
+- **Ad angles:** "Struggling to get in and out of the bath?", "Bath to walk-in shower in
+  as little as X days", "Stay safe and independent at home", and ads aimed at adult children
 
 ## What the AI asks every enquiry
-1. Car make, model and year? New or used?
-2. Which service (ceramic, PPF, tint, wrap)?
-3. Budget check: "Our ceramic packages start from about £X. Does that fit?"
-4. When do you want it done?
-5. Book the appointment into the owner's diary and send text reminders
+1. Who is the bathroom for: themselves or a parent or relative?
+2. Do you own the home? (Council and housing association tenants usually go through grants.)
+3. What do you want: bath to shower, wet room or full accessible bathroom?
+4. Any mobility needs (grab rails, seat, level access)?
+5. Timeline?
+6. Budget check: "Most conversions start from around £X. Does that work for you?"
+7. Should a family member be at the survey?
+8. Book the home survey into the owner's diary and send reminders
+
+## Caring for older customers (non-negotiable)
+- The AI says it's an automated assistant, in plain language, at the start of the call.
+- The AI speaks slowly and clearly, uses no pressure or false urgency, and offers a human callback.
+- Easy opt-out on every call and text.
+- Only call people who submitted the form with consent for automated or AI calls.
+  Have a solicitor check the wording.
+- If finance is offered, the client must follow FCA rules.
 
 ## Daily targets
 | Metric | Target |
 |---|---|
 | New leads added to the sheet | 100+ |
-| Dials | 60–80 (9:30–11:30am and 2–4pm, avoiding busy drop-off and collection times) |
+| Dials | 60–80 (7–8:30am, 12–1:30pm, 4:30–6pm, when fitters are off the tools) |
 | Owner conversations | 15–25 |
 | Meetings booked | 1–3 |
 
 ## 30-day plan
 - **Week 1:** build 300 leads, make 300 dials, refine the opener
-- **Week 2:** 300+ dials, book 5–10 meetings, run demos
-- **Week 3:** close your first studio with the guarantee, then launch their ads and AI agent
-- **Week 4:** deliver appointments, collect proof, close studios #2 and #3
+- **Week 2:** 300+ dials, book 5–10 demos
+- **Week 3:** close your first client with the guarantee, then launch their ads and AI agent
+- **Week 4:** deliver surveys, collect proof, close client #2
 
 ## Rules
-1. **No niche switching before 300 dials and 30 owner conversations.**
-2. One offer, said the same way on every call. Sell booked jobs; the AI is how you deliver them.
-3. Before calling, screen numbers against the TPS (sole traders and partnerships) and the CTPS (limited companies).
-4. The AI only calls people who enquired through the Meta form and ticked consent for
-   automated or AI calls. Have a solicitor check the wording.
-5. Ad spend always goes on the client's card.
-6. Remove anyone who asks not to be called.
+1. **This is the final niche. No switching before 300 dials and 30 owner conversations.**
+2. One offer, said the same way on every call. Sell booked surveys; the AI is how you deliver them.
+3. Screen numbers against the TPS (sole traders and partnerships) and the CTPS (limited companies) before calling.
+4. Ad spend always goes on the client's card.
+5. Remove anyone who asks not to be called.
 
-## Next phase (after 2–3 case studies)
-Move up to **loft conversion and extension builders** at £1.5–2.5k per client.
-
-## Backup (only if studios fail after 300 dials)
-**Water softener and filtration dealers.**
+## Runner-up (2027+)
+**Landlord EPC upgrade contractors:** all private rentals must reach EPC C by 1 October 2030.

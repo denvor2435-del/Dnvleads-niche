@@ -1,7 +1,6 @@
-# Cold Call Script: UK Car Protection Studios
+# Cold Call Script: UK Accessible Bathroom Fitters
 
-**Best times:** 9:30–11:30am and 2–4pm. Avoid 8–9:30am (drop-offs) and 4:30pm onwards
-(collections).
+**Best times:** 7–8:30am, 12–1:30pm, 4:30–6pm, when fitters are off the tools.
 **Before dialling:** screen the number against the TPS (sole traders and partnerships)
 and the CTPS (limited companies).
 **Goal of the call:** book a 15-minute Zoom or Google Meet demo, not to close on the phone.
@@ -11,35 +10,35 @@ and the CTPS (limited companies).
 ## 1. Opener (about 10 seconds)
 > "Hiya, is that [Name]?"
 >
-> "[Name], it's [You] from DnvrLeads. I'll be honest, this is a cold call. Can I have
-> 30 seconds to tell you why I rang, and then you can tell me if it's rubbish?"
+> "[Name], it's [You] from DnvrLeads. I'll be honest, this is a cold call. Have you got
+> 30 seconds, and then you can tell me if it's rubbish?"
 
-*If they say "go on", carry on. If it's a bad time, go to section 6.*
+*If it's a bad time, go to section 6.*
 
 ## 2. Reason for the call
-> "I work with ceramic and PPF studios. We run Facebook and Instagram ads to car owners
-> nearby, and every enquiry gets a call from our AI assistant within 60 seconds. It checks
-> what car they've got, what they want done and their budget, then books them straight
-> into your diary.
+> "I work with bathroom fitters who do walk-in showers and accessible bathrooms. We run
+> Facebook ads to homeowners nearby, often older people or their kids, who are
+> struggling with the bath. Every enquiry gets a call from our AI assistant within 60
+> seconds. It checks they own the home, what they need and their budget, then books a
+> survey straight into your diary.
 >
-> So you're not wasting time replying to 'how much for a ceramic?' messages from people
-> who want it done for £150."
+> So you're not driving out to quote for people who were just browsing, or who are
+> council tenants waiting on a grant."
 
 ## 3. Questions (let them talk)
-1. "Where's most of your work coming from at the moment: Instagram, word of mouth, Google?"
-2. "How many ceramic or PPF jobs are you doing in a typical month?"
-3. "If you had a few more of those a month, could you fit them in?"
-4. "What happens now when someone messages at 9pm asking for a price?"
+1. "How much of your work is walk-in showers and wet rooms compared with standard bathrooms?"
+2. "Where's most of it coming from: Checkatrade, word of mouth, Facebook?"
+3. "How many of those conversions do you do in a typical month? Could you take on a few more?"
+4. "How many quotes do you go out to that never come to anything?"
 5. "Have you tried Facebook ads before? How did it go?"
 
-**Listen for:** quiet weeks, time-wasters, slow replies, price shoppers, bad experiences
-with ads or agencies. Repeat their words back to them.
+**Listen for:** wasted surveys, quiet months, Checkatrade or Bark costs, slow replies,
+price shoppers, bad agency experiences. Repeat their words back to them.
 
 ## 4. Offer and guarantee
 > "Here's what I'd do. I set up the ads and the AI for you, and run it for 30 days. If I
-> don't book you at least [8–10] appointments for ceramic, PPF or tint, you don't pay my
-> fee. You only cover the ad spend, which goes on your own card, so you can see every
-> penny."
+> don't book you at least 8 qualified home surveys, you don't pay my fee. You only cover
+> the ad spend, which goes on your own card, so you see every penny."
 
 ## 5. Booking the demo
 > "Easiest thing is a quick 15-minute call where I show you the ads I'd run and you can
@@ -50,33 +49,32 @@ with ads or agencies. Repeat their words back to them.
 ## 6. Common objections
 | They say | You say |
 |---|---|
-| "I'm busy, can't talk." | "No worries. When are you on a break, around 2 today or tomorrow morning?" |
-| "We're fully booked." | "Brilliant. Are you booked with the big jobs, PPF and ceramics, or with valets? This is about filling the diary with the higher-paying work." |
-| "I get everything from Instagram and word of mouth." | "That's the best work. This just means you're not relying on it. When it goes quiet, the ads are already running." |
-| "Tried Facebook ads, they didn't work." | "Usually the ads work but nobody replies fast enough, and the lead goes cold. Our AI calls in 60 seconds, day or night. That's the difference." |
-| "How much is it?" | "Depends on your area, usually £500–1,000 a month plus ad spend. But for the first 30 days you don't pay my fee unless I hit the target, so there's no risk to you." |
-| "Send me an email." | "Course. Honestly though, it's much easier to show you the ads and let you hear the AI. 15 minutes, is [day] or [day] better?" |
-| "I don't trust AI talking to my customers." | "Fair. It only confirms the basics and books them in, and I'll let you listen to it first. If you don't like it, we don't switch it on." |
+| "I'm on a job, can't talk." | "No worries. When do you knock off, about half four, or tomorrow first thing?" |
+| "We're busy enough." | "Good to hear. Busy with the bigger conversions or the smaller jobs? This is about filling the diary with £5k+ wet rooms and walk-ins." |
+| "It all comes from word of mouth and Checkatrade." | "That's great work. This just means you're not relying on it, and these leads aren't shared with three other fitters." |
+| "Tried Facebook ads, they didn't work." | "Usually the ads work but nobody replies fast enough, or they're not qualified. Our AI calls in 60 seconds and checks they own their home before you go out." |
+| "How much is it?" | "Usually £1–1.5k a month plus ad spend. One conversion pays for months of it. And for the first 30 days you don't pay my fee unless I hit the target." |
+| "Send me an email." | "Course. Honestly, it's easier to show you the ads and let you hear the AI. 15 minutes, is [day] or [day] better?" |
+| "My customers are older, they won't like AI." | "Fair point. It says upfront that it's an assistant, speaks slowly, and offers a callback from you if they prefer. You can listen to it first, and if you don't like it, we don't switch it on." |
 | "Not interested." | "No worries. Just so I know, is that because you've got enough work, or you've had a bad experience with marketing before?" *(If they still say no, thank them and move on.)* |
-| "Already have someone doing marketing." | "Good. Are they getting you booked appointments, or just likes and followers? If it's working, stick with it." |
 
 ## 7. Voicemail (under 20 seconds)
-> "Hi [Name], it's [You] from DnvrLeads. I've got an idea to get you more ceramic and PPF
-> bookings from Facebook without chasing enquiries. I'll try you again [tomorrow
-> afternoon], or ring me on [number]. Cheers."
+> "Hi [Name], it's [You] from DnvrLeads. I've got an idea to get you more walk-in shower
+> and wet room surveys from Facebook, all pre-qualified. I'll try you again tomorrow
+> morning, or ring me on [number]. Cheers."
 
-## 8. Follow-up text (after a voicemail or "send me info")
-> "Hi [Name], [You] from DnvrLeads. As mentioned, we book ceramic/PPF/tint appointments
-> for studios using FB ads + an AI that calls every enquiry in 60 seconds. No fee unless I
-> hit the target in 30 days. Worth a 15-min look this week?"
+## 8. Follow-up text
+> "Hi [Name], [You] from DnvrLeads. As mentioned, we book pre-qualified walk-in shower and
+> wet room surveys for fitters using FB ads + an AI that calls every enquiry in 60 seconds.
+> No fee unless I hit the target in 30 days. Worth a 15-min look this week?"
 
 ---
 
 ## After every call
 Log it in the sheet:
-- **Call Outcome:** No answer / Voicemail / Gatekeeper / Not interested / Call back / Demo booked
+- **Call Outcome:** No answer / Voicemail / Not interested / Call back / Demo booked
 - **Follow-up Date**
-- **Notes:** anything they said about how they get work, their pain points or objections
+- **Notes:** how they get work, pain points, objections
 
 ## Weekly review (Friday)
 Dials → conversations → demos booked → clients won.

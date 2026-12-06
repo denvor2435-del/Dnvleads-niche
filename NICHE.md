@@ -5,8 +5,10 @@
 **Review date:** after 300 dials and 30 owner conversations, not before.
 
 ## The niche
-**Independent UK bathroom fitters who specialise in walk-in showers, bath-to-shower
-conversions, wet rooms and accessible bathrooms.**
+**Independent UK bathroom fitters, plus kitchen & bathroom fitters and plumbers who do full
+bathroom installs. You sell them walk-in shower, bath-to-shower, wet room and accessible
+bathroom leads.** They don't need to specialise already: any fitter who can install a
+walk-in shower qualifies.
 
 > DnvrLeads runs Facebook ads that book home surveys for walk-in shower and accessible
 > bathroom conversions. Every enquiry gets a call from our AI within 60 seconds to check
@@ -22,15 +24,18 @@ conversions, wet rooms and accessible bathrooms.**
 - **Underserved sub-niche:** national brands advertise heavily, which proves the demand,
   while local independents mostly rely on word of mouth and Checkatrade.
 - **Owner access:** owner-run firms, no gatekeepers. Indoor work, year-round.
+- **Lots of owners:** no official count of bathroom fitters exists, but they sit inside UK
+  plumbing, heating and installation (about 45,700 businesses, IBISWorld 2025). Bathroom
+  fitters are a big subset, likely thousands (ESTIMATE).
 
 ## Who to call
 | Criteria | Target |
 |---|---|
-| Business | Independent bathroom fitter offering walk-in showers, wet rooms, accessible or mobility bathrooms |
+| Business | Any independent bathroom fitter, kitchen & bathroom fitter, or plumber doing full bathroom installs |
 | Size | Owner + 1–10 staff or fitters |
 | Reviews | 15+ Google or Checkatrade reviews, 4.5★+ |
 | Signs they're ready | Before/after photos, "walk-in shower" or "wet room" pages, Checkatrade/Which? Trusted Trader profile |
-| Skip | National brands and franchises, bathroom showrooms with sales teams, plumbers who don't do full fits, <15 reviews |
+| Skip | National brands and franchises, showrooms with sales teams, repair-only or boiler-only plumbers, <15 reviews |
 
 ## Where
 1. **South Wales:** Cardiff, Newport, Swansea, Bridgend, Vale of Glamorgan, Caerphilly, Carmarthen
@@ -42,7 +47,8 @@ conversions, wet rooms and accessible bathrooms.**
 ## Google Maps search terms
 `walk in shower installation [town]` · `bath to shower conversion [town]` ·
 `wet room installer [town]` · `accessible bathroom [town]` · `mobility bathroom [town]` ·
-`disabled bathroom adaptations [town]` · `bathroom fitter [town]`
+`disabled bathroom adaptations [town]` · `bathroom fitter [town]` ·
+`bathroom installer [town]` · `kitchen and bathroom fitter [town]` · `bathroom renovation [town]`
 
 ## The offer
 - **Service:** Meta ads + AI calls each enquiry within 60 seconds + home surveys booked into their diary

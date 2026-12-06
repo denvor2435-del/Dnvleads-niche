@@ -12,12 +12,12 @@ Add up to 150 NEW, verified businesses to my Google Sheet today:
 [PASTE SHEET LINK]
 
 ## Who to find
-Independent UK bathroom fitting businesses that install any of: walk-in showers,
-bath-to-shower conversions, wet rooms, accessible/mobility/disabled bathrooms.
+Independent UK businesses that fit full bathrooms: bathroom fitters, kitchen & bathroom
+fitters, and plumbers who do complete bathroom installs. They do NOT need to specialise in
+accessible bathrooms (I sell them walk-in shower leads). Mark specialists in column J.
 
 **KEEP a business only if:**
-- It fits full bathrooms and mentions walk-in showers, wet rooms, bath-to-shower or
-  accessible/mobility bathrooms (check the website, Google listing, Checkatrade or Facebook)
+- It fits full bathrooms (check the website, Google listing, Checkatrade or Facebook)
 - It has 15+ reviews on Google or Checkatrade
 - It has a working phone number
 - It is independent (owner-run local business)
@@ -33,7 +33,8 @@ bath-to-shower conversions, wet rooms, accessible/mobility/disabled bathrooms.
 Use these search terms, each combined with a town:
 "walk in shower installation [town]", "bath to shower conversion [town]",
 "wet room installer [town]", "accessible bathroom [town]", "mobility bathroom [town]",
-"disabled bathroom adaptations [town]", "bathroom fitter [town]"
+"disabled bathroom adaptations [town]", "bathroom fitter [town]",
+"bathroom installer [town]", "kitchen and bathroom fitter [town]", "bathroom renovation [town]"
 
 Work through towns in this order. Check the "Towns Done" tab and continue from the first
 town not yet marked Complete:
@@ -60,10 +61,10 @@ Write where you found it in Notes, e.g. "Owner from Companies House".
 Search the business name in the Meta Ad Library (UK). Y = running ads now, N = none found.
 
 ## ICP Score
-- **A (call first):** clearly offers walk-in showers, wet rooms or accessible bathrooms
-  + 30+ reviews + recent reviews (last 3 months) + not running Meta ads, or weak ones
+- **A (call first):** fits full bathrooms + 30+ reviews + recent reviews (last 3 months)
+  + not running Meta ads, or weak ones (bonus if they already show walk-in showers/wet rooms)
 - **B:** meets the KEEP rules but is missing one or two A signals
-- **C:** borderline (general bathrooms only, few recent reviews). Add with a note.
+- **C:** borderline (mostly small plumbing jobs, few recent reviews). Add with a note.
 
 ## Accuracy rules (most important)
 - NEVER invent or guess a phone number, owner name, rating, review count or service.

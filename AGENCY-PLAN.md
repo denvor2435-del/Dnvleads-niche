@@ -7,11 +7,11 @@ Rule from the course: **don't move past a checkpoint until every box is ticked.*
 ---
 
 ## 📍 Current position
-- **Stage:** Niche switched to US garage floor coatings (2026-12-03). Module 3 re-check + Module 4 dialling
-- **Niche:** Residential garage floor coating companies, US (epoxy / polyaspartic / polyurea / flake). Offer: Meta ads + AI voice qualification. Was US roofing 2026-12-02, UK kitchens before that
-- **Region 1:** Texas metros, then AZ, FL, GA, NC, TN, NV, SC, OK in the user's city order (us-garage-coatings/data/cities.txt)
+- **Stage:** Niche switched to UK bathroom fitters (walk-in showers / accessible bathrooms), 2026-12-06. Module 4 dialling
+- **Niche:** Independent UK bathroom fitters doing full bathroom installs (walk-in shower, wet room, accessible specialists flagged). Offer: Meta ads + AI voice follow-up. Was US garage coatings 2026-12-03, US roofing, UK kitchens before that
+- **Region:** Whole UK, biggest cities first (London areas, Birmingham, Manchester, Leeds, Glasgow, Liverpool done 2026-12-06; next Sheffield). Order: Cold-Calling-lead-list/uk-bathrooms/data/cities_uk.txt
 - **Capacity:** 30 hrs/week
-- **Next action:** Dial the Garage Coatings Leads sheet (140 leads from 2026-12-02). First 5–10 calls = research calls (avg garage floor job $, margin, lead source) for 3.9
+- **Next action:** Dial the 187 numbers in "DNVRLEADS – Bathroom Fitters Call List" (tab 2026-12-06, 07 mobiles first). Screen TPS/CTPS first. First 5–10 calls = research calls (avg bathroom job £, margin, lead source)
 - **Blocked on:** nothing
 
 ---
@@ -79,6 +79,7 @@ Rule from the course: **don't move past a checkpoint until every box is ticked.*
 | 2026-11-23 | Region 1: **Surrey + Hertfordshire** | My judgment: high house values → bigger kitchens; enough firms for 200+ prospects | 4.27 |
 | 2026-11-23 | Testing period: until 500 dials | Course leaves length open; tied to Module 4 checkpoint | 3.7, 3.9, 4.27 |
 | 2026-11-24 | Daily lead list: Google Places, <150 reviews, priority towns in Surrey + Herts first; chains and off-niche trades filtered out | My own approach to fill the 4.27 prospect list. BBB is US/Canada only, so UK checks use Companies House (owner names) + TPS/CTPS | 4.27 |
+| 2026-12-06 | Niche: **UK bathroom fitters** (walk-in showers / accessible bathrooms), whole UK, biggest cities first | User's call. Simple 5-column daily call list like the kitchen one, 150–200 numbers a day | 3.2–3.5, 4.27 |
 
 | 2026-11-25 | Call framework: course train track (4.12–4.20) adapted to kitchens, kept in the private Google Sheet's *Call Script* tab, not in GitHub | Course content is confidential and these repos are public. Kitchen wording + pitch are my drafts until the offer is locked (3.13) | 4.12–4.20 |
 

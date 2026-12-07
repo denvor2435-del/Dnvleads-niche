@@ -9,9 +9,9 @@ Rule from the course: **don't move past a checkpoint until every box is ticked.*
 ## 📍 Current position
 - **Stage:** Niche switched to UK bathroom fitters (walk-in showers / accessible bathrooms), 2026-12-06. Module 4 dialling
 - **Niche:** Independent UK bathroom fitters doing full bathroom installs (walk-in shower, wet room, accessible specialists flagged). Offer: Meta ads + AI voice follow-up. Was US garage coatings 2026-12-03, US roofing, UK kitchens before that
-- **Region:** Whole UK, biggest cities first (London areas, Birmingham, Manchester, Leeds, Glasgow, Liverpool done 2026-12-06; next Sheffield). Order: Cold-Calling-lead-list/uk-bathrooms/data/cities_uk.txt
+- **Region:** Whole UK, biggest cities first. Done: London areas, Birmingham, Manchester, Leeds, Glasgow, Liverpool (12-06); Sheffield, Edinburgh, Newcastle, Nottingham, Leicester, Southampton, Portsmouth, Brighton, Reading, Milton Keynes, Coventry, Bradford, Stoke, Wolverhampton, Derby (12-07). Next: Hull. Order: Cold-Calling-lead-list/uk-bathrooms/data/cities_uk.txt
 - **Capacity:** 30 hrs/week
-- **Next action:** Dial the 187 numbers in "DNVRLEADS – Bathroom Fitters Call List" (tab 2026-12-06, 07 mobiles first). Screen TPS/CTPS first. First 5–10 calls = research calls (avg bathroom job £, margin, lead source)
+- **Next action:** Dial "DNVRLEADS – Bathroom Fitters Call List" (tabs 2026-12-06: 187, 2026-12-07: 142; 07 mobiles first). Screen TPS/CTPS first; log every session in Call Tracking
 - **Blocked on:** nothing
 
 ---
